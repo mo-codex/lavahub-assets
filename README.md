@@ -1,0 +1,1 @@
+# lavahub-assets
